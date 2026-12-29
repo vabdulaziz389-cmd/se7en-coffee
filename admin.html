@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Se7en Coffee — Admin Panel</title>
+  <link rel="stylesheet" href="admin.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <header class="topbar">
+    <h1>Se7en Coffee — Buyurtmalar</h1>
+    <button id="refreshBtn" type="button">Yangilash</button>
+  </header>
+
+  <main class="container">
+    <div id="ordersList" class="orders-grid">
+      <p class="empty">Buyurtmalar yuklanmoqda...</p>
+    </div>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
